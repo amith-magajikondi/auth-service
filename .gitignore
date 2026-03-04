@@ -1,0 +1,17 @@
+# Maven
+target/
+*.class
+
+# Environment variables - NEVER commit this
+.env
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
