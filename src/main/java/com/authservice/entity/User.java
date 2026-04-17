@@ -88,4 +88,9 @@ public class User {
         if (firstName == null && lastName == null) return email;
         return ((firstName != null ? firstName : "") + " " + (lastName != null ? lastName : "")).trim();
     }
+
+    @PrePersist
+    protected void onCreate() {
+        this.createdAt = LocalDateTime.now();
+    }
 }

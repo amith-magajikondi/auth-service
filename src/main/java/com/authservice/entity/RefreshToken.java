@@ -45,4 +45,9 @@ public class RefreshToken {
     public boolean isValid() {
         return !revoked && !isExpired();
     }
+
+    @PrePersist
+    protected void onCreate() {
+        this.createdAt = LocalDateTime.now();
+    }
 }
